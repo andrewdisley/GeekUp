@@ -35,6 +35,8 @@ main { display: grid; gap: var(--main-gap, 2rem 1.25rem); grid-template-columns:
 .content ul li a:visited { text-decoration: none; }
 .content dl { margin: 0 0 20px 0; }
 .content dl dt { font-size: 1.125em; font-weight: bold; margin: 10px 0 0 0; }
+.event-map { aspect-ratio: 4 / 3; background-color: #F2F2F2; border: 1px solid #DDDDDD; margin-block: 0.75rem 1rem; }
+.event-map .leaflet-tooltip { font-family: inherit; }
 .connect { background-color: #f8f8f8; border: 1px solid #FFC266; border-top: 2px solid var(--colour-orange); margin: 10px 0 0 0; padding: 10px; }
 .connect legend { padding: 5px 0; }
 .connect div.row { clear: both; padding: 5px 0; }

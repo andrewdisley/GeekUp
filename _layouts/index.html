@@ -7,8 +7,8 @@
 		<meta name="description" content="{{ page.meta_description }}">{% endif %}{% if page.meta_keywords %}
 		<meta name="keywords" content="{{ page.meta_keywords }}">{% endif %}
 		<meta name="author" content="Andrew Disley, Simplified http://simplified.co.uk/">
-		<link href="{{ site.assets_url }}styles/screen.css" media="screen,projection" rel="stylesheet" type="text/css">
-		<link href="{{ site.assets_url }}styles/print.css" media="print" rel="stylesheet" type="text/css">
+		<link href="{{ site.assets_url }}styles/screen.css?v={{ site.time | date: '%s' }}" media="screen,projection" rel="stylesheet" type="text/css">
+		<link href="{{ site.assets_url }}styles/print.css?v={{ site.time | date: '%s' }}" media="print" rel="stylesheet" type="text/css">
 		<link href="{{ 'favicon.ico' | absolute_url }}" rel="shortcut icon" type="image/x-icon">{% comment %}{% if site.env == 'production' %}
 		<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_ga4_id }}"></script>
 		<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', '{{ site.google_ga4_id }}');</script>{% endif %}{% endcomment %}
